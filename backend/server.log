@@ -1,0 +1,22 @@
+2025/08/05 01:18:10 Database connection established
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /static/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (4 handlers)
+[GIN-debug] HEAD   /static/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (4 handlers)
+[GIN-debug] GET    /api/v1/cards/random      --> mtg-trader/internal/handlers.RandomCardHandler (4 handlers)
+2025/08/05 01:18:10 MTG-Trader app running on http://localhost:8080
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://pkg.go.dev/github.com/gin-gonic/gin#readme-don-t-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :8080
+2025/08/05 01:18:13 Random Oracle Card fetched: Embereth Shieldbreaker // Battle Display (52e439d0-a263-4d53-9ae3-fa1f8aa8293e)
+2025/08/05 01:18:13 Random card fetched: Embereth Shieldbreaker // Battle Display (clb)
+[GIN] 2025/08/05 - 01:18:13 | 200 |   65.182513ms |             ::1 | GET      "/api/v1/cards/random"
+2025/08/05 01:19:12 Random Oracle Card fetched: Case of the Gorgon's Kiss (a89f9072-cf06-429f-a9b8-c11b5731ddd3)
+2025/08/05 01:19:12 Random card fetched: Case of the Gorgon's Kiss (mkm)
+[GIN] 2025/08/05 - 01:19:12 | 200 |   49.918205ms |       127.0.0.1 | GET      "/api/v1/cards/random"
+[GIN] 2025/08/05 - 01:19:12 | 404 |       2.054µs |       127.0.0.1 | GET      "/favicon.ico"
+signal: killed
